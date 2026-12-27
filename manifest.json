@@ -1,0 +1,17 @@
+{
+  "id": "nairyah-ptw-heatmap",
+  "name": "Nairyah-1 IPP PTW Live Tracker",
+  "short_name": "Nairyah PTW",
+  "description": "Commissioning permits, area stages and SIMOPS conflicts at Nairyah-1 IPP, with a second map for construction permits. Prepared by Dr. Sami Ullah, Company Physician Sepco3.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070d19",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
